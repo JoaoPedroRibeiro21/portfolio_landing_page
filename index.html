@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Pedro Ribeiro</title>
+    <meta name="description" content="Portfólio de João Pedro Ribeiro — Engenheiro de Software e DevOps com experiência em Python, TypeScript, infraestrutura e IA.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ====== Header / Nav ====== -->
+    <header class="header">
+        <nav class="nav">
+            <a href="#hero" class="nav__logo">jpr<span>.</span></a>
+            <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav__list">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#experiencia">Experiência</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#educacao">Educação</a></li>
+                <li><a href="#contato" class="nav__cta">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ====== Hero ====== -->
+        <section id="hero" class="hero">
+            <div class="hero__content">
+                <p class="hero__greeting">Olá, eu sou</p>
+                <h1 class="hero__name">João Pedro Ribeiro</h1>
+                <h2 class="hero__title">Engenheiro de Software <span class="amp">&amp;</span> DevOps</h2>
+                <p class="hero__summary">
+                    Atuo no desenvolvimento de software, infraestrutura e integração de soluções de IA.
+                    Combinando prática em DevOps com desenvolvimento em Python e TypeScript para criar
+                    sistemas robustos e eficientes.
+                </p>
+                <div class="hero__actions">
+                    <a href="#contato" class="btn btn--primary">Entrar em contato</a>
+                    <a href="#experiencia" class="btn btn--ghost">Ver experiência</a>
+                </div>
+            </div>
+            <div class="hero__visual" aria-hidden="true">
+                <div class="hero__code">
+                    <pre><span class="c-key">const</span> <span class="c-fn">dev</span> = {
+  <span class="c-prop">nome</span>: <span class="c-str">'João Pedro Ribeiro'</span>,
+  <span class="c-prop">cargo</span>: <span class="c-str">'Eng. Software / DevOps'</span>,
+  <span class="c-prop">local</span>: <span class="c-str">'Limeira, SP'</span>,
+  <span class="c-prop">stack</span>: [<span class="c-str">'Python'</span>, <span class="c-str">'TS'</span>, <span class="c-str">'Docker'</span>, <span class="c-str">'K8s'</span>],
+  <span class="c-prop">disponivel</span>: <span class="c-bool">true</span>
+};</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== Sobre ====== -->
+        <section id="sobre" class="section">
+            <div class="section__header">
+                <span class="section__index">01</span>
+                <h2 class="section__title">Sobre</h2>
+            </div>
+            <div class="about">
+                <p>
+                    Sou engenheiro de software com sólida experiência em infraestrutura de TI e DevOps.
+                    Comecei minha jornada como estagiário de infraestrutura e hoje atuo com desenvolvimento de
+                    software, gestão de servidores e implementação de soluções de inteligência artificial.
+                </p>
+                <p>
+                    Tenho paixão por resolver problemas reais através de tecnologia — seja automatizando fluxos de
+                    trabalho, integrando sistemas internos ou construindo agentes de IA. Busco sempre unir
+                    boas práticas de engenharia com visão de infraestrutura e confiabilidade.
+                </p>
+                <p>
+                    Atualmente, desenvolvo projetos autônomos com IA.
+                </p>
+            </div>
+        </section>
+
+        <!-- ====== Experiência ====== -->
+        <section id="experiencia" class="section">
+            <div class="section__header">
+                <span class="section__index">02</span>
+                <h2 class="section__title">Experiência</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline__item">
+                    <div class="timeline__period">Maio 2025 — Atual</div>
+                    <div class="timeline__body">
+                        <h3 class="timeline__role">Engenheiro de Software / DevOps</h3>
+                        <p class="timeline__company">Freelance / Projetos Autônomos — Limeira (Remoto)</p>
+                        <ul class="timeline__list">
+                            <li>Desenvolvimento de Agente de IA focado em atendimento ao cliente e envio de orçamentos.</li>
+                            <li>Levantamento de requisitos de software e construção de arquitetura.</li>
+                            <li>Integração com sistemas internos e implementação de LLMs (OpenAI API / LangChain).</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="timeline__item">
+                    <div class="timeline__period">Jan 2024 — Jun 2026</div>
+                    <div class="timeline__body">
+                        <h3 class="timeline__role">Analista de Infraestrutura</h3>
+                        <p class="timeline__company">VR Software — Limeira, SP (Presencial)</p>
+                        <ul class="timeline__list">
+                            <li>Gerenciamento de acesso e ativos.</li>
+                            <li>Monitoramento e configuração de servidores.</li>
+                            <li>Desenvolvimento, integração e suporte de sistemas internos para otimização de fluxos de trabalho.</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="timeline__item">
+                    <div class="timeline__period">Set 2022 — Dez 2023</div>
+                    <div class="timeline__body">
+                        <h3 class="timeline__role">Estagiário de Infraestrutura</h3>
+                        <p class="timeline__company">VR Software — Limeira, SP (Presencial)</p>
+                        <ul class="timeline__list">
+                            <li>Formatação e manutenção de hardware.</li>
+                            <li>Helpdesk interno para colaboradores.</li>
+                            <li>Onboarding técnico (acessos e equipamentos) de novos colaboradores.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ====== Skills ====== -->
+        <section id="skills" class="section">
+            <div class="section__header">
+                <span class="section__index">03</span>
+                <h2 class="section__title">Skills</h2>
+            </div>
+            <div class="skills">
+                <h3 class="skills__category">Desenvolvimento</h3>
+                <div class="skills__grid">
+                    <span class="skill">Python</span>
+                    <span class="skill">TypeScript</span>
+                    <span class="skill">Node.js</span>
+                    <span class="skill">FastAPI</span>
+                    <span class="skill">Flask</span>
+                    <span class="skill">PostgreSQL</span>
+                    <span class="skill">LangChain</span>
+                    <span class="skill">LangGraph</span>
+                    <span class="skill">LangSmith</span>
+                    <span class="skill">OpenAI API</span>
+                </div>
+                <h3 class="skills__category">Infraestrutura &amp; DevOps</h3>
+                <div class="skills__grid">
+                    <span class="skill">Docker</span>
+                    <span class="skill">Kubernetes</span>
+                    <span class="skill">Nginx</span>
+                    <span class="skill">AWS BedRock</span>
+                    <span class="skill">Red Hat Openshift</span>
+                    <span class="skill">pfSense</span>
+                    <span class="skill">GLPI</span>
+                    <span class="skill">Manutenção de Hardware</span>
+                </div>
+                <h3 class="skills__category">Idiomas</h3>
+                <div class="skills__grid">
+                    <span class="skill">Português <em>(Nativo)</em></span>
+                    <span class="skill">Inglês <em>(Intermediário)</em></span>
+                    <span class="skill">Francês <em>(Básico)</em></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== Educação ====== -->
+        <section id="educacao" class="section">
+            <div class="section__header">
+                <span class="section__index">04</span>
+                <h2 class="section__title">Educação</h2>
+            </div>
+            <div class="education">
+                <div class="education__item">
+                    <h3 class="education__degree">Pós Graduação em Data Science</h3>
+                    <p class="education__school">Descomplica UniAméricas</p>
+                    <p class="education__period">Abril 2026 — Atualmente</p>
+                </div>
+                
+                <div class="education__item">
+                    <h3 class="education__degree">Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+                    <p class="education__school">UNIP — Universidade Paulista · Limeira, SP</p>
+                    <p class="education__period">Jan 2022 — Dez 2024</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== Contato ====== -->
+        <section id="contato" class="section">
+            <div class="section__header">
+                <span class="section__index">05</span>
+                <h2 class="section__title">Contato</h2>
+            </div>
+            <div class="contact">
+                <p class="contact__lead">Tem um projeto em mente ou quer bater um papo sobre tecnologia? Vamos conversar.</p>
+                <div class="contact__links">
+                    <a href="mailto:dejpribeiro@gmail.com" class="contact-card">
+                        <span class="contact-card__icon">✉</span>
+                        <span class="contact-card__label">Email</span>
+                        <span class="contact-card__value">dejpribeiro@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/joão-pedro-ribeiro" target="_blank" rel="noopener" class="contact-card">
+                        <span class="contact-card__icon">in</span>
+                        <span class="contact-card__label">LinkedIn</span>
+                        <span class="contact-card__value">/joão-pedro-ribeiro</span>
+                    </a>
+                    <a href="https://github.com/JoaoPedroRibeiro21" target="_blank" rel="noopener" class="contact-card">
+                        <span class="contact-card__icon">gh</span>
+                        <span class="contact-card__label">GitHub</span>
+                        <span class="contact-card__value">/JoaoPedroRibeiro21</span>
+                    </a>
+                    <a href="tel:+5519981860406" class="contact-card">
+                        <span class="contact-card__icon">☎</span>
+                        <span class="contact-card__label">Telefone</span>
+                        <span class="contact-card__value">(19) 98186-0406</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ====== Footer ====== -->
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> João Pedro Ribeiro</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
