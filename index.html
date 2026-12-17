@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>João Pedro Ribeiro</title>
-    <meta name="description" content="Portfólio de João Pedro Ribeiro — Engenheiro de Software e DevOps com experiência em Python, TypeScript, infraestrutura e IA.">
+    <title data-i18n="meta.title">João Pedro Ribeiro — AI Engineer & MLOps</title>
+    <meta name="description" data-i18n="meta.description" content="Portfólio de João Pedro Ribeiro — AI Engineer & MLOps com experiência em Python, LangChain, OpenAI, AWS BedRock, dados e infraestrutura.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -14,17 +14,25 @@
     <!-- ====== Header / Nav ====== -->
     <header class="header">
         <nav class="nav">
-            <a href="#hero" class="nav__logo">jpr<span>.</span></a>
+            <a href="#hero" class="nav__logo">jpr<span class="dot">.</span></a>
             <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
             <ul class="nav__list">
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#experiencia">Experiência</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#educacao">Educação</a></li>
-                <li><a href="#contato" class="nav__cta">Contato</a></li>
+                <li><a href="#sobre" data-i18n="nav.about">Sobre</a></li>
+                <li><a href="#experiencia" data-i18n="nav.experience">Experiência</a></li>
+                <li><a href="#projetos" data-i18n="nav.projects">Projetos</a></li>
+                <li><a href="#processo" data-i18n="nav.process">Processo</a></li>
+                <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+                <li><a href="#educacao" data-i18n="nav.education">Educação</a></li>
+                <li><a href="#alem" data-i18n="nav.beyond">Além do código</a></li>
+                <li><a href="#contato" class="nav__cta" data-i18n="nav.contact">Contato</a></li>
             </ul>
+            <div class="lang-toggle" role="group" aria-label="Seletor de idioma">
+                <button class="lang-toggle__btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+                <span class="lang-toggle__sep">|</span>
+                <button class="lang-toggle__btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
         </nav>
     </header>
 
@@ -32,27 +40,30 @@
         <!-- ====== Hero ====== -->
         <section id="hero" class="hero">
             <div class="hero__content">
-                <p class="hero__greeting">Olá, eu sou</p>
+                <p class="hero__greeting" data-i18n="hero.greeting">Olá, eu sou</p>
                 <h1 class="hero__name">João Pedro Ribeiro</h1>
-                <h2 class="hero__title">Engenheiro de Software <span class="amp">&amp;</span> DevOps</h2>
-                <p class="hero__summary">
-                    Atuo no desenvolvimento de software, infraestrutura e integração de soluções de IA.
-                    Combinando prática em DevOps com desenvolvimento em Python e TypeScript para criar
-                    sistemas robustos e eficientes.
+                <h2 class="hero__title" data-i18n="hero.title">AI Engineer <span class="amp">&amp;</span> MLOps</h2>
+                <p class="hero__summary" data-i18n="hero.summary">
+                    Desenvolvo soluções de IA com Python, LLMs e LangChain — do protótipo ao deploy em
+                    infraestrutura containerizada. Combinando dados, engenharia e DevOps para colocar
+                    modelos em produção com confiabilidade.
                 </p>
                 <div class="hero__actions">
-                    <a href="#contato" class="btn btn--primary">Entrar em contato</a>
-                    <a href="#experiencia" class="btn btn--ghost">Ver experiência</a>
+                    <a href="#contato" class="btn btn--primary" data-i18n="hero.ctaContact">Entrar em contato</a>
+                    <a href="#projetos" class="btn btn--ghost" data-i18n="hero.ctaProjects">Ver projetos</a>
                 </div>
             </div>
             <div class="hero__visual" aria-hidden="true">
                 <div class="hero__code">
-                    <pre><span class="c-key">const</span> <span class="c-fn">dev</span> = {
-  <span class="c-prop">nome</span>: <span class="c-str">'João Pedro Ribeiro'</span>,
-  <span class="c-prop">cargo</span>: <span class="c-str">'Eng. Software / DevOps'</span>,
-  <span class="c-prop">local</span>: <span class="c-str">'Limeira, SP'</span>,
-  <span class="c-prop">stack</span>: [<span class="c-str">'Python'</span>, <span class="c-str">'TS'</span>, <span class="c-str">'Docker'</span>, <span class="c-str">'K8s'</span>],
-  <span class="c-prop">disponivel</span>: <span class="c-bool">true</span>
+                    <pre><span class="c-com">// perfil</span>
+<span class="c-key">const</span> <span class="c-fn">dev</span> = {
+  <span class="c-prop">nome</span>:    <span class="c-str">'João Pedro Ribeiro'</span>,
+  <span class="c-prop">cargo</span>:   <span class="c-str">'AI Engineer &amp; MLOps'</span>,
+  <span class="c-prop">local</span>:   <span class="c-str">'Limeira, SP'</span>,
+  <span class="c-prop">ia</span>:      [<span class="c-str">'LangChain'</span>, <span class="c-str">'OpenAI'</span>, <span class="c-str">'BedRock'</span>],
+  <span class="c-prop">dados</span>:   [<span class="c-str">'Python'</span>, <span class="c-str">'SQL'</span>, <span class="c-str">'Pandas'</span>],
+  <span class="c-prop">devops</span>:  [<span class="c-str">'Docker'</span>, <span class="c-str">'K8s'</span>, <span class="c-str">'AWS'</span>],
+  <span class="c-prop">aberto</span>:  <span class="c-bool">true</span>
 };</pre>
                 </div>
             </div>
@@ -62,21 +73,24 @@
         <section id="sobre" class="section">
             <div class="section__header">
                 <span class="section__index">01</span>
-                <h2 class="section__title">Sobre</h2>
+                <h2 class="section__title" data-i18n="about.title">Sobre</h2>
             </div>
             <div class="about">
-                <p>
-                    Sou engenheiro de software com sólida experiência em infraestrutura de TI e DevOps.
-                    Comecei minha jornada como estagiário de infraestrutura e hoje atuo com desenvolvimento de
-                    software, gestão de servidores e implementação de soluções de inteligência artificial.
+                <p data-i18n="about.p1">
+                    Comecei como estagiário de infraestrutura e hoje trabalho no encontro entre
+                    <strong>dados</strong>, <strong>inteligência artificial</strong> e
+                    <strong>engenharia de produção</strong>. Minha trajetória foi uma transição natural:
+                    de formatar máquinas e configurar servidores, para integrar LLMs em sistemas reais.
                 </p>
-                <p>
-                    Tenho paixão por resolver problemas reais através de tecnologia — seja automatizando fluxos de
-                    trabalho, integrando sistemas internos ou construindo agentes de IA. Busco sempre unir
-                    boas práticas de engenharia com visão de infraestrutura e confiabilidade.
+                <p data-i18n="about.p2">
+                    Atualmente, foco em construir agentes de IA com LangChain/LangGraph, integrando
+                    modelos da OpenAI e AWS BedRock a fluxos internos. Cuido do ciclo completo:
+                    levantando requisitos, prototipando, avaliando e fazendo deploy em ambientes
+                    containerizados.
                 </p>
-                <p>
-                    Atualmente, desenvolvo projetos autônomos com IA.
+                <p data-i18n="about.p3">
+                    Estou em transição ativa para a área de Dados &amp; IA — curso pós-graduação em
+                    Data Science e aplico o que aprendo em projetos autônomos.
                 </p>
             </div>
         </section>
@@ -85,84 +99,330 @@
         <section id="experiencia" class="section">
             <div class="section__header">
                 <span class="section__index">02</span>
-                <h2 class="section__title">Experiência</h2>
+                <h2 class="section__title" data-i18n="experience.title">Experiência</h2>
             </div>
             <div class="timeline">
                 <article class="timeline__item">
-                    <div class="timeline__period">Maio 2025 — Atual</div>
+                    <div class="timeline__period" data-i18n="experience.e1.period">Maio 2025 — Jan 2026</div>
                     <div class="timeline__body">
-                        <h3 class="timeline__role">Engenheiro de Software / DevOps</h3>
-                        <p class="timeline__company">Freelance / Projetos Autônomos — Limeira (Remoto)</p>
+                        <h3 class="timeline__role" data-i18n="experience.e1.role">Engenheiro de IA / Freelance</h3>
+                        <p class="timeline__company" data-i18n="experience.e1.company">Projetos Autônomos — Limeira (Remoto)</p>
                         <ul class="timeline__list">
-                            <li>Desenvolvimento de Agente de IA focado em atendimento ao cliente e envio de orçamentos.</li>
-                            <li>Levantamento de requisitos de software e construção de arquitetura.</li>
-                            <li>Integração com sistemas internos e implementação de LLMs (OpenAI API / LangChain).</li>
+                            <li data-i18n="experience.e1.b1">Desenvolvimento de agente de IA para atendimento ao cliente e envio automatizado de orçamentos.</li>
+                            <li data-i18n="experience.e1.b2">Integração com APIs externas (WhatsApp, CRM) e bancos de dados PostgreSQL.</li>
+                            <li data-i18n="experience.e1.b3">Implementação de fluxos com LangChain, LangGraph e LLMs da OpenAI.</li>
+                            <li data-i18n="experience.e1.b4">Containerização das aplicações com Docker e deploy em ambiente cloud.</li>
                         </ul>
+                        <div class="timeline__tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">LangChain</span>
+                            <span class="tag">LangGraph</span>
+                            <span class="tag">OpenAI</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
                     </div>
                 </article>
                 <article class="timeline__item">
-                    <div class="timeline__period">Jan 2024 — Jun 2026</div>
+                    <div class="timeline__period" data-i18n="experience.e2.period">Jan 2024 — Jun 2026</div>
                     <div class="timeline__body">
-                        <h3 class="timeline__role">Analista de Infraestrutura</h3>
-                        <p class="timeline__company">VR Software — Limeira, SP (Presencial)</p>
+                        <h3 class="timeline__role" data-i18n="experience.e2.role">Analista de Infraestrutura</h3>
+                        <p class="timeline__company" data-i18n="experience.e2.company">VR Software — Limeira, SP (Presencial)</p>
                         <ul class="timeline__list">
-                            <li>Gerenciamento de acesso e ativos.</li>
-                            <li>Monitoramento e configuração de servidores.</li>
-                            <li>Desenvolvimento, integração e suporte de sistemas internos para otimização de fluxos de trabalho.</li>
+                            <li data-i18n="experience.e2.b1">Gerenciamento de acessos, ativos e monitoramento de servidores.</li>
+                            <li data-i18n="experience.e2.b2">Desenvolvimento e integração de sistemas internos para automação de fluxos.</li>
+                            <li data-i18n="experience.e2.b3">Suporte técnico e onboarding de novos colaboradores.</li>
                         </ul>
+                        <div class="timeline__tags">
+                            <span class="tag">Linux</span>
+                            <span class="tag">Nginx</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">GLPI</span>
+                        </div>
                     </div>
                 </article>
                 <article class="timeline__item">
-                    <div class="timeline__period">Set 2022 — Dez 2023</div>
+                    <div class="timeline__period" data-i18n="experience.e3.period">Set 2022 — Dez 2023</div>
                     <div class="timeline__body">
-                        <h3 class="timeline__role">Estagiário de Infraestrutura</h3>
-                        <p class="timeline__company">VR Software — Limeira, SP (Presencial)</p>
+                        <h3 class="timeline__role" data-i18n="experience.e3.role">Estagiário de Infraestrutura</h3>
+                        <p class="timeline__company" data-i18n="experience.e3.company">VR Software — Limeira, SP (Presencial)</p>
                         <ul class="timeline__list">
-                            <li>Formatação e manutenção de hardware.</li>
-                            <li>Helpdesk interno para colaboradores.</li>
-                            <li>Onboarding técnico (acessos e equipamentos) de novos colaboradores.</li>
+                            <li data-i18n="experience.e3.b1">Formatação, manutenção de hardware e suporte helpdesk.</li>
+                            <li data-i18n="experience.e3.b2">Onboarding técnico de novos colaboradores.</li>
                         </ul>
+                        <div class="timeline__tags">
+                            <span class="tag">Hardware</span>
+                            <span class="tag">Helpdesk</span>
+                            <span class="tag">pfSense</span>
+                        </div>
                     </div>
                 </article>
             </div>
         </section>
 
+        <!-- ====== Projetos ====== -->
+        <section id="projetos" class="section">
+            <div class="section__header">
+                <span class="section__index">03</span>
+                <h2 class="section__title" data-i18n="projects.title">Projetos</h2>
+            </div>
+            <p class="section__lead" data-i18n="projects.lead">
+                Cases de IA e dados onde aplico LangChain, LLMs e Python para resolver problemas reais.
+            </p>
+            <div class="projects">
+                <article class="project-card" data-project>
+                    <button class="project-card__header" type="button" aria-expanded="false">
+                        <span class="project-card__tag" data-i18n="projects.p1.tag">IA Agente</span>
+                        <h3 class="project-card__title" data-i18n="projects.p1.title">Agente de atendimento com IA</h3>
+                        <span class="project-card__chev" aria-hidden="true">+</span>
+                    </button>
+                    <div class="project-card__body">
+                        <p data-i18n="projects.p1.body">
+                            Agente conversacional que automatiza o primeiro atendimento ao cliente,
+                            entende contexto, consulta o banco de produtos e dispara o envio de
+                            orçamentos personalizados. Construído com LangChain, LangGraph e LLMs
+                            da OpenAI, integrado a APIs de mensagem e CRM.
+                        </p>
+                        <div class="project-card__stack">
+                            <span class="tag">Python</span>
+                            <span class="tag">LangChain</span>
+                            <span class="tag">LangGraph</span>
+                            <span class="tag">OpenAI API</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-project>
+                    <button class="project-card__header" type="button" aria-expanded="false">
+                        <span class="project-card__tag" data-i18n="projects.p2.tag">LLM &amp; Cloud</span>
+                        <h3 class="project-card__title" data-i18n="projects.p2.title">Integração com AWS BedRock</h3>
+                        <span class="project-card__chev" aria-hidden="true">+</span>
+                    </button>
+                    <div class="project-card__body">
+                        <p data-i18n="projects.p2.body">
+                            Pipeline que consome modelos foundation da AWS BedRock para tarefas de
+                            clasesificação e sumarização. Avaliação comparativa entre modelos,
+                            tuning de prompts e observabilidade básica do comportamento do agente.
+                        </p>
+                        <div class="project-card__stack">
+                            <span class="tag">AWS BedRock</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Boto3</span>
+                            <span class="tag">LangSmith</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-project>
+                    <button class="project-card__header" type="button" aria-expanded="false">
+                        <span class="project-card__tag" data-i18n="projects.p3.tag">Dados</span>
+                        <h3 class="project-card__title" data-i18n="projects.p3.title">Análise &amp; automação de dados</h3>
+                        <span class="project-card__chev" aria-hidden="true">+</span>
+                    </button>
+                    <div class="project-card__body">
+                        <p data-i18n="projects.p3.body">
+                            Scripts e notebooks para exploração de dados, limpeza e geração de
+                            relatórios automatizados. Stack Python com Pandas, integração a
+                            PostgreSQL e visualização para apoio à decisão.
+                        </p>
+                        <div class="project-card__stack">
+                            <span class="tag">Python</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-project>
+                    <button class="project-card__header" type="button" aria-expanded="false">
+                        <span class="project-card__tag" data-i18n="projects.p4.tag">DevOps</span>
+                        <h3 class="project-card__title" data-i18n="projects.p4.title">Infraestrutura containerizada</h3>
+                        <span class="project-card__chev" aria-hidden="true">+</span>
+                    </button>
+                    <div class="project-card__body">
+                        <p data-i18n="projects.p4.body">
+                            Dockerização de serviços internos, orquestração com Kubernetes e
+                            experimentação com Red Hat OpenShift. Foco em reprodutibilidade de
+                            ambiente e deploy consistente entre dev e prod.
+                        </p>
+                        <div class="project-card__stack">
+                            <span class="tag">Docker</span>
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">OpenShift</span>
+                            <span class="tag">Nginx</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ====== Como eu trabalho ====== -->
+        <section id="processo" class="section">
+            <div class="section__header">
+                <span class="section__index">04</span>
+                <h2 class="section__title" data-i18n="process.title">Como eu trabalho</h2>
+            </div>
+            <p class="section__lead" data-i18n="process.lead">
+                Um ciclo enxuto para tirar uma ideia de IA do papel e colocá-la em produção.
+            </p>
+            <ol class="process">
+                <li class="process__step">
+                    <span class="process__num">01</span>
+                    <h3 class="process__name" data-i18n="process.s1.title">Entender o problema</h3>
+                    <p class="process__desc" data-i18n="process.s1.desc">Conversa com stakeholders, mapeamento do fluxo atual e dos dados disponíveis.</p>
+                </li>
+                <li class="process__step">
+                    <span class="process__num">02</span>
+                    <h3 class="process__name" data-i18n="process.s2.title">Explorar os dados</h3>
+                    <p class="process__desc" data-i18n="process.s2.desc">Análise exploratória, limpeza e definição dos limites do que o modelo precisa saber.</p>
+                </li>
+                <li class="process__step">
+                    <span class="process__num">03</span>
+                    <h3 class="process__name" data-i18n="process.s3.title">Prototipar o agente</h3>
+                    <p class="process__desc" data-i18n="process.s3.desc">Construção do fluxo com LangChain/LangGraph, escolha do LLM e tuning de prompts.</p>
+                </li>
+                <li class="process__step">
+                    <span class="process__num">04</span>
+                    <h3 class="process__name" data-i18n="process.s4.title">Avaliar &amp; medir</h3>
+                    <p class="process__desc" data-i18n="process.s4.desc">Testes manuais, observabilidade com LangSmith e ajustes a partir de feedback real.</p>
+                </li>
+                <li class="process__step">
+                    <span class="process__num">05</span>
+                    <h3 class="process__name" data-i18n="process.s5.title">Deploy com DevOps</h3>
+                    <p class="process__desc" data-i18n="process.s5.desc">Containerização, orquestração e monitoramento — entrega reprodutível e confiável.</p>
+                </li>
+            </ol>
+        </section>
+
         <!-- ====== Skills ====== -->
         <section id="skills" class="section">
             <div class="section__header">
-                <span class="section__index">03</span>
-                <h2 class="section__title">Skills</h2>
+                <span class="section__index">05</span>
+                <h2 class="section__title" data-i18n="skills.title">Skills</h2>
             </div>
-            <div class="skills">
-                <h3 class="skills__category">Desenvolvimento</h3>
-                <div class="skills__grid">
-                    <span class="skill">Python</span>
-                    <span class="skill">TypeScript</span>
-                    <span class="skill">Node.js</span>
-                    <span class="skill">FastAPI</span>
-                    <span class="skill">Flask</span>
-                    <span class="skill">PostgreSQL</span>
-                    <span class="skill">LangChain</span>
-                    <span class="skill">LangGraph</span>
-                    <span class="skill">LangSmith</span>
-                    <span class="skill">OpenAI API</span>
+            <p class="section__lead" data-i18n="skills.lead">
+                Três trilhas equilibradas: IA/ML, Dados &amp; Analytics e DevOps.
+            </p>
+            <div class="tracks">
+                <div class="track">
+                    <div class="track__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+                            <circle cx="12" cy="4" r="2"/>
+                            <circle cx="5" cy="12" r="2"/>
+                            <circle cx="19" cy="12" r="2"/>
+                            <circle cx="12" cy="20" r="2"/>
+                            <line x1="12" y1="6" x2="6" y2="11"/>
+                            <line x1="12" y1="6" x2="18" y2="11"/>
+                            <line x1="6" y1="13" x2="11" y2="19"/>
+                            <line x1="18" y1="13" x2="13" y2="19"/>
+                        </svg>
+                    </div>
+                    <h3 class="track__title" data-i18n="skills.t1.title">IA &amp; Machine Learning</h3>
+                    <ul class="track__list">
+                        <li>LangChain</li>
+                        <li>LangGraph</li>
+                        <li>LangSmith</li>
+                        <li>OpenAI API</li>
+                        <li>AWS BedRock</li>
+                        <li>Prompt Engineering</li>
+                        <li>Agentes Autônomos</li>
+                        <li>RAG</li>
+                    </ul>
                 </div>
-                <h3 class="skills__category">Infraestrutura &amp; DevOps</h3>
-                <div class="skills__grid">
-                    <span class="skill">Docker</span>
-                    <span class="skill">Kubernetes</span>
-                    <span class="skill">Nginx</span>
-                    <span class="skill">AWS BedRock</span>
-                    <span class="skill">Red Hat Openshift</span>
-                    <span class="skill">pfSense</span>
-                    <span class="skill">GLPI</span>
-                    <span class="skill">Manutenção de Hardware</span>
+                <div class="track">
+                    <div class="track__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                            <line x1="12" y1="20" x2="12" y2="9"/>
+                            <line x1="18" y1="20" x2="18" y2="5"/>
+                            <line x1="3" y1="20" x2="21" y2="20"/>
+                        </svg>
+                    </div>
+                    <h3 class="track__title" data-i18n="skills.t2.title">Dados &amp; Analytics</h3>
+                    <ul class="track__list">
+                        <li>Python</li>
+                        <li>SQL</li>
+                        <li>PostgreSQL</li>
+                        <li>Pandas</li>
+                        <li>ETL</li>
+                        <li>Visualização de dados</li>
+                        <li>Análise exploratória</li>
+                    </ul>
                 </div>
-                <h3 class="skills__category">Idiomas</h3>
-                <div class="skills__grid">
-                    <span class="skill">Português <em>(Nativo)</em></span>
-                    <span class="skill">Inglês <em>(Intermediário)</em></span>
-                    <span class="skill">Francês <em>(Básico)</em></span>
+                <div class="track">
+                    <div class="track__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 2v3"/>
+                            <path d="M12 19v3"/>
+                            <path d="M4.2 4.2l2.1 2.1"/>
+                            <path d="M17.7 17.7l2.1 2.1"/>
+                            <path d="M2 12h3"/>
+                            <path d="M19 12h3"/>
+                            <path d="M4.2 19.8l2.1-2.1"/>
+                            <path d="M17.7 6.3l2.1-2.1"/>
+                        </svg>
+                    </div>
+                    <h3 class="track__title" data-i18n="skills.t3.title">DevOps &amp; Infra</h3>
+                    <ul class="track__list">
+                        <li>Docker</li>
+                        <li>Kubernetes</li>
+                        <li>Red Hat OpenShift</li>
+                        <li>AWS</li>
+                        <li>Nginx</li>
+                        <li>Linux</li>
+                        <li>CI/CD</li>
+                        <li>Monitoramento</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="languages">
+                <h3 class="languages__title" data-i18n="skills.langTitle">Idiomas</h3>
+                <ul class="languages__list">
+                    <li><strong>Português</strong> <span data-i18n="skills.lang1">— Nativo</span></li>
+                    <li><strong>Inglês</strong> <span data-i18n="skills.lang2">— Intermediário</span></li>
+                    <li><strong>Francês</strong> <span data-i18n="skills.lang3">— Básico</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ====== Certificações ====== -->
+        <section id="certificacoes" class="section">
+            <div class="section__header">
+                <span class="section__index">06</span>
+                <h2 class="section__title" data-i18n="certs.title">Certificações</h2>
+            </div>
+            <div class="certs">
+                <div class="cert">
+                    <h3 class="cert__name" data-i18n="certs.c1.name">AWS Certified AI Practitioner</h3>
+                    <p class="cert__org" data-i18n="certs.c1.org">Amazon Web Services</p>
+                </div>
+                <div class="cert">
+                    <h3 class="cert__name" data-i18n="certs.c2.name">Generative AI and AI Agents with Amazon BedRock</h3>
+                    <p class="cert__org" data-i18n="certs.c2.org">Amazon Web Services</p>
+                </div>
+                <div class="cert">
+                    <h3 class="cert__name" data-i18n="certs.c3.name">Cloud-Native Development with OpenShift and Kubernetes</h3>
+                    <p class="cert__org" data-i18n="certs.c3.org">Red Hat</p>
+                </div>
+                <div class="cert">
+                    <h3 class="cert__name" data-i18n="certs.c4.name">Machine Learning with Python</h3>
+                    <p class="cert__org" data-i18n="certs.c4.org">IBM</p>
+                </div>
+                <div class="cert">
+                    <h3 class="cert__name" data-i18n="certs.c5.name">Foundation: Introduction to Agent Observability &amp; Evaluations</h3>
+                    <p class="cert__org" data-i18n="certs.c5.org">LangChain Academy</p>
+                </div>
+                <div class="cert">
+                    <h3 class="cert__name" data-i18n="certs.c6.name">Deep Learning with PyTorch</h3>
+                    <p class="cert__org" data-i18n="certs.c6.org">IBM</p>
+                </div>
+                <div class="cert">
+                    <h3 class="cert__name" data-i18n="certs.c7.name">Deep Learning with Keras and TensorFlow</h3>
+                    <p class="cert__org" data-i18n="certs.c7.org">IBM</p>
                 </div>
             </div>
         </section>
@@ -170,36 +430,65 @@
         <!-- ====== Educação ====== -->
         <section id="educacao" class="section">
             <div class="section__header">
-                <span class="section__index">04</span>
-                <h2 class="section__title">Educação</h2>
+                <span class="section__index">07</span>
+                <h2 class="section__title" data-i18n="education.title">Educação</h2>
             </div>
             <div class="education">
-                <div class="education__item">
-                    <h3 class="education__degree">Pós Graduação em Data Science</h3>
-                    <p class="education__school">Descomplica UniAméricas</p>
-                    <p class="education__period">Abril 2026 — Atualmente</p>
+                <div class="education__item education__item--featured">
+                    <span class="education__badge" data-i18n="education.b1.badge">Em andamento</span>
+                    <h3 class="education__degree" data-i18n="education.b1.degree">Pós-graduação em Data Science</h3>
+                    <p class="education__school" data-i18n="education.b1.school">Descomplica UniAméricas</p>
+                    <p class="education__period" data-i18n="education.b1.period">Jun 2026 — Atualmente</p>
                 </div>
-                
                 <div class="education__item">
-                    <h3 class="education__degree">Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
-                    <p class="education__school">UNIP — Universidade Paulista · Limeira, SP</p>
-                    <p class="education__period">Jan 2022 — Dez 2024</p>
+                    <h3 class="education__degree" data-i18n="education.b2.degree">Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+                    <p class="education__school" data-i18n="education.b2.school">UNIP — Universidade Paulista · Limeira, SP</p>
+                    <p class="education__period" data-i18n="education.b2.period">Jan 2022 — Dez 2024</p>
                 </div>
+            </div>
+        </section>
+
+        <!-- ====== Além do Código ====== -->
+        <section id="alem" class="section">
+            <div class="section__header">
+                <span class="section__index">08</span>
+                <h2 class="section__title" data-i18n="beyond.title">Além do código</h2>
+            </div>
+            <div class="beyond">
+                <p data-i18n="beyond.p1">
+                    Fora da tela, gosto de trocar ideia sobre tecnologia em comunidades, ouvir podcasts
+                    de produto e ficção científica, e perder tempo calculando a melhor estratégia
+                    num jogo de tabuleiro. Acho que parte do que faz um bom engenheiro de IA é
+                    continuar curioso sobre o mundo fora dos dados.
+                </p>
+                <p data-i18n="beyond.p2">
+                    Sou de Limeira, interior de São Paulo, e trabalho remoto há mais de um ano —
+                    aprendi a gostar do ritmo calmo e a transformar tempo de deslocamento em tempo
+                    de leitura e estudo.
+                </p>
+                <p data-i18n="beyond.p3">
+                    <!-- TODO: ajustar hobbies/interesses pessoais quando preferir -->
+                    Curiosidade rápida: já me vi explicando RAG pra um amigo que só queria saber
+                    por que o chatbot dele não respondia sobre o próprio produto.
+                </p>
             </div>
         </section>
 
         <!-- ====== Contato ====== -->
         <section id="contato" class="section">
             <div class="section__header">
-                <span class="section__index">05</span>
-                <h2 class="section__title">Contato</h2>
+                <span class="section__index">09</span>
+                <h2 class="section__title" data-i18n="contact.title">Contato</h2>
             </div>
             <div class="contact">
-                <p class="contact__lead">Tem um projeto em mente ou quer bater um papo sobre tecnologia? Vamos conversar.</p>
+                <p class="contact__lead" data-i18n="contact.lead">
+                    Tem um projeto de IA, uma ideia pra validar, ou quer trocar uma ideia sobre MLOps?
+                    Vamos conversar.
+                </p>
                 <div class="contact__links">
                     <a href="mailto:dejpribeiro@gmail.com" class="contact-card">
                         <span class="contact-card__icon">✉</span>
-                        <span class="contact-card__label">Email</span>
+                        <span class="contact-card__label" data-i18n="contact.email">Email</span>
                         <span class="contact-card__value">dejpribeiro@gmail.com</span>
                     </a>
                     <a href="https://www.linkedin.com/in/joão-pedro-ribeiro" target="_blank" rel="noopener" class="contact-card">
@@ -212,10 +501,10 @@
                         <span class="contact-card__label">GitHub</span>
                         <span class="contact-card__value">/JoaoPedroRibeiro21</span>
                     </a>
-                    <a href="tel:+5519981860406" class="contact-card">
-                        <span class="contact-card__icon">☎</span>
-                        <span class="contact-card__label">Telefone</span>
-                        <span class="contact-card__value">(19) 98186-0406</span>
+                </div>
+                <div class="contact__cv">
+                    <a href="curriculo_joaopedro_iaV2.pdf" download class="btn btn--primary btn--lg">
+                        <span data-i18n="contact.cv">Baixar currículo (PDF)</span>
                     </a>
                 </div>
             </div>
@@ -224,7 +513,15 @@
 
     <!-- ====== Footer ====== -->
     <footer class="footer">
-        <p>&copy; <span id="year"></span> João Pedro Ribeiro</p>
+        <span class="footer__name">&copy; <span id="year"></span> João Pedro Ribeiro</span>
+        <span class="footer__tag" data-i18n="footer.tag">Construindo o futuro, um agente de IA por vez.</span>
+        <nav class="footer__social" aria-label="Redes sociais">
+            <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-ribeiro" target="_blank" rel="noopener">LinkedIn</a>
+            <span class="sep">·</span>
+            <a href="https://github.com/JoaoPedroRibeiro21" target="_blank" rel="noopener">GitHub</a>
+            <span class="sep">·</span>
+            <a href="mailto:dejpribeiro@gmail.com">Email</a>
+        </nav>
     </footer>
 
     <script src="main.js"></script>

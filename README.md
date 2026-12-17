@@ -1,17 +1,45 @@
 # Portfólio — João Pedro Ribeiro
 
-Landing page pessoal de João Pedro Ribeiro, Engenheiro de Software / DevOps.
+Landing page pessoal de **João Pedro Ribeiro — AI Engineer & MLOps**.
+
+Site single-page focado na área de **Dados / IA**, com DevOps como complemento técnico.
+Bilingue (PT/EN com toggle), tema **light moderno**, três trilhas de skills lado-a-lado.
 
 ## Stack
 
-- HTML5, CSS3 e JavaScript puro (sem frameworks, sem build)
+- HTML5, CSS3 e JavaScript puro (sem frameworks, sem build step)
+- Google Fonts: Inter + JetBrains Mono
 - Compatível com GitHub Pages
+- i18n via objeto `translations` em `main.js` com persistência em `localStorage`
+
+## Estrutura
+
+```
+site/
+├── index.html              # Conteúdo + atributos data-i18n
+├── styles.css              # Light theme moderno, tokens, trilhas lado-a-lado
+├── main.js                 # i18n, cards expansíveis, reveal, menu mobile
+├── curriculo_joaopedro_iaV2.pdf   # Currículo para download
+└── README.md
+```
+
+## Seções
+
+1. **Hero** — apresentação e stack de IA/Dados/DevOps
+2. **Sobre** — bio reescrita com foco em IA/Dados
+3. **Experiência** — timeline (Freelance IA · Analista Infra · Estagiário Infra)
+4. **Projetos** — cards expansíveis com cases de IA/Dados
+5. **Como eu trabalho** — processo de 5 passos
+6. **Skills** — três trilhas lado-a-lado (IA/ML · Dados · DevOps)
+7. **Certificações**
+8. **Educação** — com destaque para a pós em Data Science
+9. **Além do código** — seção pessoal
+10. **Contato** — cards + botão "Baixar CV"
 
 ## Rodar localmente
 
-Abra o `index.html` diretamente no navegador, ou rode um servidor estático:
-
 ```bash
+cd /Users/joao/Documents/Desenvolvimento/Portolio/site
 python3 -m http.server 8000
 ```
 
@@ -19,32 +47,24 @@ Acesse http://localhost:8000.
 
 ## Publicar no GitHub Pages
 
-1. Crie um repositório no GitHub (ex: `site` ou `<seu-usuario>.github.io`).
-2. Suba os arquivos deste projeto:
-   ```bash
-   git init
-   git add .
-   git commit -m "Portfólio inicial"
-   git branch -M main
-   git remote add origin https://github.com/SEU_USUARIO/SEU_REPO.git
-   git push -u origin main
-   ```
-3. No GitHub, vá em **Settings → Pages**.
-4. Em **Source**, escolha a branch `main` e a pasta `/ (root)`.
-5. Salve. O site ficará disponível em `https://SEU_USUARIO.github.io/SEU_REPO/`.
+Setup atual (branch `main`, pasta `/root`) já é compatível. Para republicar:
 
-> Se o repositório se chamar `SEU_USUARIO.github.io`, o site ficará em `https://SEU_USUARIO.github.io/`.
-
-## Estrutura
-
+```bash
+git add .
+git commit -m "Refatoração: foco IA/MLOps, light theme, PT/EN"
+git push origin main
 ```
-├── index.html   # Estrutura e conteúdo
-├── styles.css   # Estilos (tema dark minimalista)
-├── main.js      # Interações (menu mobile, reveal, scroll suave)
-└── README.md
-```
+
+O site fica disponível em `https://SEU_USUARIO.github.io/SEU_REPO/`.
 
 ## Editar conteúdo
 
-Todo o conteúdo está no `index.html`. Para atualizar textos, experiência,
-skills ou contatos, edite diretamente as seções correspondentes.
+- Textos visíveis: edite `index.html` (seções e atributos `data-i18n`).
+- Traduções: edite o objeto `translations` em `main.js` (chaves `pt` e `en`).
+- Visual: edite os tokens CSS em `:root` no topo de `styles.css`.
+
+## TODO deixados pelo template
+
+- Substituir placeholders da seção **Certificações** pelas certificações reais obtidas.
+- Ajustar parágrafos da seção **Além do código** com hobbies/interesses pessoais preferidos.
+- (Opcional) Adicionar versão `cv-en.pdf` para o toggle PT/EN baixar um currículo em inglês.
